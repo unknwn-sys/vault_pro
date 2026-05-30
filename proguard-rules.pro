@@ -1,0 +1,5 @@
+-keep class dagger.hilt.** { *; }
+-keep class hilt_aggregated_deps.** { *; }
+-keep class androidx.room.** { *; }
+-keep @androidx.room.Entity class * { *; }
+-dontwarn javax.annotation.**
